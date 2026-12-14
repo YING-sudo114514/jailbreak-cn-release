@@ -1,0 +1,12 @@
+# 占位：本地环境文件，禁止提交
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+*.log
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
